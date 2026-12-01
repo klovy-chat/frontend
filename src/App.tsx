@@ -26,6 +26,7 @@ import { Invite } from "./pages/Invite";
 import { Settings } from "./settings/Settings";
 import { ExternalLinkWarning } from "./components/common/ExternalLinkWarning";
 import { ToastProvider } from "./context/ToastContext";
+import { StageAnnouncement } from "./components/common/StageAnnouncement";
 
 function AuthOnlyRoute({ children }: { children: React.ReactNode }) {
   const { user, loading } = useAuth();
@@ -142,8 +143,13 @@ export default function App() {
   }, []);
   return (
     <ToastProvider>
-      <AppRoutes />
-      <ExternalLinkWarning />
+      <div className="app-frame">
+        <StageAnnouncement />
+        <div className="app-frame__content">
+          <AppRoutes />
+        </div>
+        <ExternalLinkWarning />
+      </div>
     </ToastProvider>
   );
 }

@@ -1117,6 +1117,11 @@
     "lead": "Administrator wystawił ostrzeżenie za naruszenie regulaminu. Zapoznaj się z jego treścią. Kolejne lub poważniejsze naruszenia mogą skutkować tymczasowym zawieszeniem lub trwałym usunięciem konta.",
     "accept": "Rozumiem i akceptuję"
   },
+  "stageAnnouncement": {
+    "ariaLabel": "Informacja o obecnym etapie Klovy Chat",
+    "message": "Żegnając obecny etap Klovy Chat.",
+    "link": "Przeczytaj, o co chodzi"
+  },
   "announcements": {
     "title": "Ogłoszenie",
     "lead": "Administrator opublikował ważną informację lub changelog. Po zamknięciu nie będzie już wyświetlana.",

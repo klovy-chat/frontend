@@ -1113,6 +1113,11 @@
     "lead": "An administrator issued a warning for violating the terms of service. Read it carefully. Further or more serious violations may result in temporary suspension or permanent account removal.",
     "accept": "I understand and accept"
   },
+  "stageAnnouncement": {
+    "ariaLabel": "Information about the current stage of Klovy Chat",
+    "message": "Saying goodbye to the current stage of Klovy Chat.",
+    "link": "Read what is changing"
+  },
   "announcements": {
     "title": "Announcement",
     "lead": "An administrator published an important update or changelog. Once dismissed, it will not be shown again.",
